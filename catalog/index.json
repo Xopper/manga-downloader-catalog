@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T12:30:44.456116811Z",
+ "generated": "2026-12-06T09:40:09.817548534Z",
  "sites": [
   {
    "site": "02.ngomik.cc",
@@ -67,16 +67,16 @@
   {
    "site": "akuma.moe",
    "file": "akuma.moe.json.gz",
-   "entries": 89740,
-   "crawled": "2026-11-29T08:56:54.513877167Z",
-   "sha256": "327d74b5ec9ca2537eac971112a968ffa8913353ac96b76f8e964031c97de867"
+   "entries": 94287,
+   "crawled": "2026-12-06T09:05:59.852182921Z",
+   "sha256": "a3f9a2e90d6d80162cda32bef2e86aa6ae3821e25e9fd66b9a2d356fead2e52f"
   },
   {
    "site": "allporncomic.com",
    "file": "allporncomic.com.json.gz",
-   "entries": 11217,
-   "crawled": "2026-11-29T12:16:21.406077443Z",
-   "sha256": "67c202e04db46025228b5690f09244262e21f81dad991d3866868b57bc3cde53"
+   "entries": 11242,
+   "crawled": "2026-12-06T09:06:29.921869312Z",
+   "sha256": "ecd624fc8195e070883f7cabd1c945ae2ce411b28e4ad4889a6d09bfe73be416"
   },
   {
    "site": "allporncomic.io",
@@ -158,9 +158,9 @@
   {
    "site": "asmhentai.com",
    "file": "asmhentai.com.json.gz",
-   "entries": 38342,
-   "crawled": "2026-11-29T12:17:47.299121737Z",
-   "sha256": "b8a474c1a2dcfc0c1adc3c0147d71ed4a8ee36a50b9b924035180e88e7061060"
+   "entries": 41218,
+   "crawled": "2026-12-06T09:25:12.477859179Z",
+   "sha256": "22fb8c4062a75f0e8013f6be1e7083bf4b46611461515ff4fd3ac07efb54a75d"
   },
   {
    "site": "asmotoon.com",
@@ -193,9 +193,9 @@
   {
    "site": "athreascans.com",
    "file": "athreascans.com.json.gz",
-   "entries": 378,
-   "crawled": "2026-11-29T08:45:04.939191284Z",
-   "sha256": "53f3c913155717afa8eb329c49f3aab9d291e0145df905a34622bfb126b05d36"
+   "entries": 381,
+   "crawled": "2026-12-06T08:53:29.805549508Z",
+   "sha256": "08239ffcbbd3b197a451016797ec233f72a39070d755033c57644bb79dd090bf"
   },
   {
    "site": "atsu.moe",
@@ -522,9 +522,9 @@
   {
    "site": "doujins.com",
    "file": "doujins.com.json.gz",
-   "entries": 4808,
-   "crawled": "2026-11-29T08:57:05.605332427Z",
-   "sha256": "a48d0e372f0fccf9cb1f6315d0da4225121fdef0e27d05d2e2b2899bb2271e4b"
+   "entries": 4868,
+   "crawled": "2026-12-06T09:04:37.457178415Z",
+   "sha256": "23e9dd576a97c1bf242ac4efb44fa7064dc9f5492371c5ab8f2ead6467688aa3"
   },
   {
    "site": "dragonball-multiverse.com",
@@ -599,16 +599,16 @@
   {
    "site": "erisscans.com",
    "file": "erisscans.com.json.gz",
-   "entries": 613,
-   "crawled": "2026-11-29T08:56:29.068382287Z",
-   "sha256": "4a28e9382f42012946d13939a808594e31e50e4888b5775aa955916c44babfc4"
+   "entries": 623,
+   "crawled": "2026-12-06T09:04:56.635910786Z",
+   "sha256": "40892a9567e9eba52cfab39c5b758f1a30f2480822f38dea13642ce977320fca"
   },
   {
    "site": "erofus.com",
    "file": "erofus.com.json.gz",
-   "entries": 1017,
-   "crawled": "2026-11-22T08:07:10.241455112Z",
-   "sha256": "95dae6c260bb88611203a019fb3da08896efe25f8ee1a6657102341f5b15b050"
+   "entries": 1023,
+   "crawled": "2026-12-06T08:58:33.695314017Z",
+   "sha256": "284575206a0ad4f94ce670a739bcdde352f069acf49e0d6946b99daceb7dc30c"
   },
   {
    "site": "eskimangalar.com",
@@ -858,30 +858,30 @@
   {
    "site": "hentaienvy.com",
    "file": "hentaienvy.com.json.gz",
-   "entries": 60375,
-   "crawled": "2026-11-29T09:03:25.867121076Z",
-   "sha256": "ca69136ad6c71ce9744cecfb8b05d1a4930e757e6bd23a6f9023860d8f251257"
+   "entries": 65952,
+   "crawled": "2026-12-06T09:10:37.14103872Z",
+   "sha256": "9e673601d19c0c895c48e1848f54bd897bd013370675d57f4ccf060f341467c2"
   },
   {
    "site": "hentaiera.com",
    "file": "hentaiera.com.json.gz",
-   "entries": 58322,
-   "crawled": "2026-11-29T08:56:52.539146474Z",
-   "sha256": "c0d9d248ab88fc413db89f502aae110ec88df66e208f05f9760f7279b13fd7a8"
+   "entries": 63798,
+   "crawled": "2026-12-06T09:04:59.446039212Z",
+   "sha256": "3eba76affb7168e7d50babd4964e9df1a12b0416d3fb09bbd78233bdfae7561d"
   },
   {
    "site": "hentaifc.com",
    "file": "hentaifc.com.json.gz",
-   "entries": 25397,
-   "crawled": "2026-11-29T12:30:44.41433302Z",
-   "sha256": "dddb8d4b166c918e75b5fdfe049ac2ad8e0bc9d56894c2bf64b2f8549d97b504"
+   "entries": 25623,
+   "crawled": "2026-12-06T09:07:28.105939576Z",
+   "sha256": "38695e826b469de8eda095372dd701eb8776c7de34da78191fee5aff3c688ca3"
   },
   {
    "site": "hentaifox.com",
    "file": "hentaifox.com.json.gz",
-   "entries": 15149,
-   "crawled": "2026-11-29T09:26:34.752087845Z",
-   "sha256": "419037855b27866e5dde18679cbf9582eecbeabcf1f4030bb42d75d6b65be0a1"
+   "entries": 15669,
+   "crawled": "2026-12-06T09:32:59.088965017Z",
+   "sha256": "7853cb03c314a82137e2fd172b04fc27e63c892f0c3f777fcad9d2403b3f0a88"
   },
   {
    "site": "hentaihand.com",
@@ -935,9 +935,9 @@
   {
    "site": "hentairox.com",
    "file": "hentairox.com.json.gz",
-   "entries": 43918,
-   "crawled": "2026-11-29T08:59:27.718632639Z",
-   "sha256": "bb14fcbb7f6fb62cb4a2f33d745566ba3273dea5fb8485e77dfdae147ae77522"
+   "entries": 46538,
+   "crawled": "2026-12-06T09:06:24.743857704Z",
+   "sha256": "c4c76f119127bcd727cc22d131bafc6f6cb0b35481d5256f6360712397e313ea"
   },
   {
    "site": "hentaisco.cc",
@@ -984,9 +984,9 @@
   {
    "site": "hentaizap.com",
    "file": "hentaizap.com.json.gz",
-   "entries": 62157,
-   "crawled": "2026-11-29T08:56:08.664863573Z",
-   "sha256": "216060454acb3b2dc064bcc7fd9828d09f0a7b3cfb29ee5b70111cc89a4f5b0a"
+   "entries": 67723,
+   "crawled": "2026-12-06T09:03:44.770267092Z",
+   "sha256": "b05a0fc1fc068365cb5923d77c67c2674c4a7777c4a03adf78e0c241fdf4885e"
   },
   {
    "site": "hentalk.pw",
@@ -1083,8 +1083,8 @@
    "site": "ilikecomix.com",
    "file": "ilikecomix.com.json.gz",
    "entries": 15444,
-   "crawled": "2026-11-29T12:53:01.268642665Z",
-   "sha256": "9126a8a7663a0cb06d1781b25736476952a62f7916f37bcfa495dd9ee05cc62e"
+   "crawled": "2026-12-06T09:18:56.646711721Z",
+   "sha256": "73e253f6dd1d1466430f3d6d55dd0f13bab725d0b80e99ef2df2c797f56c51f7"
   },
   {
    "site": "imanevilgod.com",
@@ -1096,9 +1096,9 @@
   {
    "site": "imhentai.xxx",
    "file": "imhentai.xxx.json.gz",
-   "entries": 34912,
-   "crawled": "2026-11-29T09:00:24.783712996Z",
-   "sha256": "ea7cfe39caeaf2b04160343b65b37b1350b38062608a10423a2ab5cd0d8f4c8a"
+   "entries": 36559,
+   "crawled": "2026-12-06T09:05:33.564450711Z",
+   "sha256": "a71c7019b6ab767b887d50b8c10533655d113b25795ed0ffb1715acbe67d7d63"
   },
   {
    "site": "infrafandub.com",
@@ -1208,9 +1208,9 @@
   {
    "site": "kingcomix.com",
    "file": "kingcomix.com.json.gz",
-   "entries": 7283,
-   "crawled": "2026-11-29T09:06:13.866207533Z",
-   "sha256": "b00549025501a02d3f0ff206b4d1301c08d402135924699fc0edde9af7c32180"
+   "entries": 7314,
+   "crawled": "2026-12-06T09:10:30.162540733Z",
+   "sha256": "dc41da15db28a9a357cbea48f15cb69631e3e9bbc276630b38feb4cd7a4fd432"
   },
   {
    "site": "kingofshojo.com",
@@ -1509,9 +1509,9 @@
   {
    "site": "manga18.club",
    "file": "manga18.club.json.gz",
-   "entries": 3363,
-   "crawled": "2026-11-29T08:56:42.830152903Z",
-   "sha256": "1361f32183e656c5960304aedb4db4fa6e7071ab55d69fd6551e779994d5fbe0"
+   "entries": 3376,
+   "crawled": "2026-12-06T09:04:11.509818172Z",
+   "sha256": "bf201527c0e0970ccf588d3fdaa0bf32bea84a067e80a5975a582aff88efb876"
   },
   {
    "site": "manga18.me",
@@ -1586,9 +1586,9 @@
   {
    "site": "mangade.io",
    "file": "mangade.io.json.gz",
-   "entries": 801,
-   "crawled": "2026-11-29T09:01:20.846232036Z",
-   "sha256": "af2af38f4506c32cd90a31edb1aad633edf34be9f0dc534791147a4084fb5d88"
+   "entries": 1001,
+   "crawled": "2026-12-06T09:08:47.007762008Z",
+   "sha256": "7869972a2869e0801a35ece8afd02c697c9f915dd82acd019c78af21b71c34d7"
   },
   {
    "site": "mangadelsiglotvmanga.com.mx",
@@ -1607,9 +1607,9 @@
   {
    "site": "mangadex.org",
    "file": "mangadex.org.json.gz",
-   "entries": 5764,
-   "crawled": "2026-11-29T09:14:49.126248218Z",
-   "sha256": "f0f30a33c02605acc74249684650cde4836a3a6cc64e100957ef62a4f087985f"
+   "entries": 6497,
+   "crawled": "2026-12-06T09:21:51.879586502Z",
+   "sha256": "85ea6e8ed511b23c17eeaa73e8cecbaae4c3ba96966f812636875c9a402e0e05"
   },
   {
    "site": "mangadistrict.com",
@@ -1649,9 +1649,9 @@
   {
    "site": "mangafire.to",
    "file": "mangafire.to.json.gz",
-   "entries": 39481,
-   "crawled": "2026-11-29T09:17:53.703426087Z",
-   "sha256": "c368195e8c3df3beece1a99a8d45fb0491327fc4570086af1a627d0efa14165e"
+   "entries": 51350,
+   "crawled": "2026-12-06T09:25:09.688750605Z",
+   "sha256": "6d67b3b8e1e12a7bb37e071b902160d635d71c1346e13d21fdda5f03316980ae"
   },
   {
    "site": "mangaforfree.com",
@@ -1705,16 +1705,16 @@
   {
    "site": "mangahub.io",
    "file": "mangahub.io.json.gz",
-   "entries": 19803,
-   "crawled": "2026-11-29T09:10:42.409265703Z",
-   "sha256": "ddd38309af6f0d83514cffd5ff0378299a1de0ba305669e48b37a7959869ac5b"
+   "entries": 20291,
+   "crawled": "2026-12-06T09:17:45.216022346Z",
+   "sha256": "7a111231d6674a7f8ddcbb0409913751f9713bd49c06d500129748c269c52c3c"
   },
   {
    "site": "mangak.io",
    "file": "mangak.io.json.gz",
-   "entries": 14158,
-   "crawled": "2026-11-29T09:03:08.266004462Z",
-   "sha256": "e75a791608d55e8d0602bf214db167c2989429949ffda65fa6b455116646f2e6"
+   "entries": 18211,
+   "crawled": "2026-12-06T09:11:17.584026965Z",
+   "sha256": "e7734db863551a61c584934d0db881908cda98b4f4cc269206dd53bbe2fdc8f2"
   },
   {
    "site": "mangakakalot.fun",
@@ -1796,9 +1796,9 @@
   {
    "site": "mangaonline.fun",
    "file": "mangaonline.fun.json.gz",
-   "entries": 20391,
-   "crawled": "2026-11-29T08:55:49.220358357Z",
-   "sha256": "7ae0f4833a8319ea719b5e64180dba81b2e046f7efacf1088b251146d6b48cb4"
+   "entries": 20881,
+   "crawled": "2026-12-06T09:03:05.510911321Z",
+   "sha256": "0794c12417005b489e3a7b19714e2507122a5fdebfd1d1328c844306892b158c"
   },
   {
    "site": "mangapanda.onl",
@@ -1887,9 +1887,9 @@
   {
    "site": "mangataro.org",
    "file": "mangataro.org.json.gz",
-   "entries": 1401,
-   "crawled": "2026-11-29T09:00:20.583666596Z",
-   "sha256": "49335df5cf92e535565bf212813845d398c9dbaf483ae22386d1064b0a7451ab"
+   "entries": 1601,
+   "crawled": "2026-12-06T09:08:33.517716866Z",
+   "sha256": "e54c75126ba818713d31e3b4529ef4648a884918e1ea1e15dc9ebbb6b922eae1"
   },
   {
    "site": "mangatime-square.com",
@@ -2174,9 +2174,9 @@
   {
    "site": "mkissa.to",
    "file": "mkissa.to.json.gz",
-   "entries": 1392,
-   "crawled": "2026-11-29T09:08:23.763604115Z",
-   "sha256": "b01f292c16d4eadb67f5711e8d518f8821663099d0442a95987637d5a7f16c26"
+   "entries": 1591,
+   "crawled": "2026-12-06T09:14:20.106686071Z",
+   "sha256": "9420d0ebd36a772719e6ec7287d7435a48049b84e3a90caea64be5ea9cff97e3"
   },
   {
    "site": "monopolymanhua.com",
@@ -2195,9 +2195,9 @@
   {
    "site": "multporn.net",
    "file": "multporn.net.json.gz",
-   "entries": 7148,
-   "crawled": "2026-11-29T08:47:09.225534437Z",
-   "sha256": "f6c0c5dd259bc1f3e48e553f8ca88c3f9e3bbf2269b5b66fcff37c865f0546e8"
+   "entries": 7177,
+   "crawled": "2026-12-06T08:53:12.586619222Z",
+   "sha256": "fc089779e98d6998b499ff3334fb578bc3840e376838ef5066a80aa1ed3bb691"
   },
   {
    "site": "mundomanhwa.com",
@@ -2223,16 +2223,16 @@
   {
    "site": "myhentaicomics.com",
    "file": "myhentaicomics.com.json.gz",
-   "entries": 27662,
-   "crawled": "2026-11-29T12:36:33.511794599Z",
-   "sha256": "dfecbf25a5cd49750a5806a0a86aa372842cdc3b7ff5768165c1f287073ac6de"
+   "entries": 27837,
+   "crawled": "2026-12-06T08:58:45.109037892Z",
+   "sha256": "2dd0999ab2283f39bcaf46cf6a3fb07d94f5f8c8f0a23c16ceaa961f1fc1d906"
   },
   {
    "site": "myhentaigallery.com",
    "file": "myhentaigallery.com.json.gz",
-   "entries": 14166,
-   "crawled": "2026-11-29T08:56:24.980729044Z",
-   "sha256": "91a58f103426c88ee2c3c5fc54f63a238b6299944515a63c7bc6e30a727e7a32"
+   "entries": 14344,
+   "crawled": "2026-12-06T09:04:52.879036994Z",
+   "sha256": "e15177b0c04e97483388dc428dca5303abeba3895dfc738f1d5399894d01fa54"
   },
   {
    "site": "myreadingcomic.com",
@@ -2307,9 +2307,9 @@
   {
    "site": "nhentai.xxx",
    "file": "nhentai.xxx.json.gz",
-   "entries": 46628,
-   "crawled": "2026-11-29T12:37:21.332342407Z",
-   "sha256": "00dd00a91bfe2c1ae5cddb2e99e39b66a4f55ee306676ab43091e3997dc75752"
+   "entries": 48989,
+   "crawled": "2026-12-06T08:56:34.703411212Z",
+   "sha256": "f226caf5ee8b875903c3b4bf3b5f599551269d82624a9c917ca681dbc64fa3f4"
   },
   {
    "site": "niji-translations.com",
@@ -2370,9 +2370,9 @@
   {
    "site": "nyanukafe.com",
    "file": "nyanukafe.com.json.gz",
-   "entries": 6,
-   "crawled": "2026-11-22T08:06:46.224942639Z",
-   "sha256": "0bc8338502d48ddd623925ebb4d043afb8975f76928a65f0495bd270444859d7"
+   "entries": 7,
+   "crawled": "2026-12-06T08:58:08.648751497Z",
+   "sha256": "b1c5b589af35f401ca48b8d7e13d31a6d6ab3cadd0893afa2696266b821db9d9"
   },
   {
    "site": "nyraxmanga.com",
@@ -2462,8 +2462,8 @@
    "site": "panda.chaika.moe",
    "file": "panda.chaika.moe.json.gz",
    "entries": 20997,
-   "crawled": "2026-11-29T08:59:46.168480387Z",
-   "sha256": "262b49e88c918e34313f4fd2e3d2a4b25c4b24580c98243255014f3ffc4229b5"
+   "crawled": "2026-12-06T09:07:13.748258832Z",
+   "sha256": "762a3327e0a4eee19d1a355f5ba750ef7c99496a4acb51e3dd1c9116e8f79bcb"
   },
   {
    "site": "paradise-bl.com",
@@ -2636,9 +2636,9 @@
   {
    "site": "rokuhentai.com",
    "file": "rokuhentai.com.json.gz",
-   "entries": 265,
-   "crawled": "2026-11-29T09:14:59.827392604Z",
-   "sha256": "3194687e1160f784995b42ffecef3c6a9a1c716f38dd847cf4f40ffc7446b810"
+   "entries": 288,
+   "crawled": "2026-12-06T09:19:07.601868438Z",
+   "sha256": "9e9a5ba728c9ae0476763279c1b1b33f9e60e913920638d55f5f3c457e1bbaed"
   },
   {
    "site": "roliascan.com",
@@ -3175,9 +3175,9 @@
   {
    "site": "writerscans.com",
    "file": "writerscans.com.json.gz",
-   "entries": 27,
-   "crawled": "2026-10-15T09:00:50.565835513Z",
-   "sha256": "32affd116e4b88a3f0c81783d1314bf8ef83611c241f90220ec201a63525e28e"
+   "entries": 28,
+   "crawled": "2026-12-06T08:56:13.368667712Z",
+   "sha256": "f4deaf99d291ee1517d95542721f09957511fb452db96788ca9118f11fc0c3ec"
   },
   {
    "site": "wuxiaworld.site",
@@ -3266,9 +3266,9 @@
   {
    "site": "xcomic.me",
    "file": "xcomic.me.json.gz",
-   "entries": 19243,
-   "crawled": "2026-11-29T09:23:13.597384309Z",
-   "sha256": "2c01ee35db1fbfb8d4750da09943c621f76190d830f9515844b99b4478e3a254"
+   "entries": 20326,
+   "crawled": "2026-12-06T09:27:02.929246754Z",
+   "sha256": "af27350596cfdee34185d466c978697270c5bf21f592f027bce250efd78884e4"
   },
   {
    "site": "xlecx.one",
@@ -3294,9 +3294,9 @@
   {
    "site": "yabai.si",
    "file": "yabai.si.json.gz",
-   "entries": 14714,
-   "crawled": "2026-11-29T08:45:18.829481027Z",
-   "sha256": "0e7948241b0938a80ae87b7f7950a9c31363145ca80e9e4953a7494a534babaf"
+   "entries": 20303,
+   "crawled": "2026-12-06T08:52:29.83568243Z",
+   "sha256": "3c4c2c3558367d6298881cfbeef712204f27d72cd0a2f1da3877c7b2ad9cc9ce"
   },
   {
    "site": "yakshacomics.com",
@@ -3368,7 +3368,7 @@
    "file": "sources.json",
    "entries": 0,
    "crawled": "0001-01-01T00:00:00Z",
-   "sha256": "2618dd75223340d3a01251ca3c3551e1e65442a1ef56db59946ef6bd0b3c7b94"
+   "sha256": "5e4568df300e1f069787d47d198ab6c46678c77d279efd0dfc4ca5ea4a3ed0ae"
   }
  ]
 }
